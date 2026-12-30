@@ -23,7 +23,8 @@ export const serversKeys = {
 
 export const useGameServers = (profile: TGetGameServersRequest) => {
   return useQuery({
-    queryKey: serversKeys.entities(),
+    queryKey: [...serversKeys.entities(), profile.profileName],
+    refetchInterval: 15_000,
     queryFn: () => gameServerService.getServers(profile),
     select: (data) => data?.data,
   });
