@@ -25,7 +25,7 @@ export const useMods = ({ profileName }: { profileName: string }) => {
 
 export const useOptionalMods = ({ profileName }: { profileName: string }) => {
   return useQuery({
-    queryKey: modsKeys.optinal(),
+    queryKey: [...modsKeys.optinal(), profileName],
     queryFn: () => modService.getModsOptionalList({ profileName }),
     select: (data) => data.data.data,
   });
@@ -54,6 +54,7 @@ export const usePutModDetails = () => {
     mutationFn: (data: TPutModOptionalRequest) => modService.putModDetails(data),
     onSuccess: async (data) => {
       await queryClient.invalidateQueries({ queryKey: profileKeys.all });
+      await queryClient.invalidateQueries({ queryKey: modsKeys.modsDetails() });
       toast.success('Успешно', {
         description: `Модификация успешно обновлена`,
       });

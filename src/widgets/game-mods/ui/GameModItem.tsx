@@ -19,6 +19,8 @@ import {
 import { useRemoveProfileMod } from '@/shared/hooks';
 import { usePutModDetails } from '@/shared/hooks/useMods';
 
+import { ModAppearance } from './ModAppearance';
+
 interface GameModItemType {
   mod: ModBaseEntity;
   profile: ProfileExtendedBaseEntity;
@@ -119,6 +121,9 @@ export const GameModItem = ({ mod, profile, details }: GameModItemType) => {
               </div>
             </form>
           </Form>
+          <ModAppearance profile={profile.profileName} name={mod.name}
+            title={form.watch("title") ?? details[`${mod.name}.jar`]?.title}
+            description={form.watch("description") ?? details[`${mod.name}.jar`]?.description} />
         </div>
       </TableCell>
       <TableCell>

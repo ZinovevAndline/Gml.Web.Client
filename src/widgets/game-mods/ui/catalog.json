@@ -1,0 +1,22 @@
+[
+  {"category":"social","keywords":["voicechat","plasmovoice","голосов","microphone","микрофон"]},
+  {"category":"performance","keywords":["sodium","optifine","embeddium","rubidium","повышениеfps"]},
+  {"category":"visual","keywords":["iris","shader","шейдер","oculus","skybox"]},
+  {"category":"map","keywords":["minimap","worldmap","xaero","journeymap","voxelmap","карта","карты","навигац","compass","waypoint"]},
+  {"category":"visual","keywords":["zoom","приближен","spyglass"]},
+  {"category":"gameplay","keywords":["appleskin","hunger","голод","насыщен","food"]},
+  {"category":"visual","keywords":["dynamiclight","lighting","освещен","динамическийсвет","lambdynlights","torch"]},
+  {"category":"cosmetic","keywords":["cape","плащ","skinlayers","skinrestorer","cosmetic","emotecraft","modelcustom","скины"]},
+  {"category":"visual","keywords":["continuity","текстур","texture","bettergrass","glass","ctm","polytone"]},
+  {"category":"interface","keywords":["modmenu","менюмод","config","настройк"]},
+  {"category":"interface","keywords":["shulker","шалкер","tooltip","подсказк","inventory","инвентар"]},
+  {"category":"interface","keywords":["jade","wthit","waila","информацияоблок","blockinfo"]},
+  {"category":"performance","keywords":["lithium","ferrite","memory","modernfix","c2me","optim","оптимизац","performance","производительн","fps","быстродейст"]},
+  {"category":"performance","keywords":["culling","видимость","скрытиеобъект"]},
+  {"category":"interface","keywords":["betterf3","debug","отладк","hud","интерфейс","overlay"]},
+  {"category":"visual","keywords":["leaves","листв","particle","частиц","визуал","график","анимаци","animatica","weather"]},
+  {"category":"sound","keywords":["footsteps","шагов"]},
+  {"category":"sound","keywords":["ambient","sound","music","аудио","звук","музык","audio"]},
+  {"category":"gameplay","keywords":["mouse","мыш","keybind","control","управлен","геймплей","gameplay","tweaks"]},
+  {"category":"gameplay","keywords":["replay","записьигр","записьвидео","camera","камер","screenshot","скриншот"]}
+]

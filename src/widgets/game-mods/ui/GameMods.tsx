@@ -189,8 +189,8 @@ export const GameMods = ({ profile }: GameServersParams) => {
           <Table className="border border-dashed rounded-2xl overflow-x-hidden">
             <TableBody>
               {filteredOptionalMods && detailsMods && filteredOptionalMods.length > 0 ? (
-                filteredOptionalMods.map((mod, index) => (
-                  <TableRow key={index}>
+                filteredOptionalMods.map((mod) => (
+                  <TableRow key={JSON.stringify([profile.profileName, mod.name])}>
                     <GameModItem mod={mod} details={detailsMods} profile={profile}/>
                   </TableRow>
                 ))
